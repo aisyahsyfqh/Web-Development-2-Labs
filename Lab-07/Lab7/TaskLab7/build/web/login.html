@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <h2>Student Login</h2>
+
+    <form action="UserServlet"
+          method="POST">
+
+        <!-- Hidden action -->
+        <input type="hidden"
+               name="action"
+               value="login">
+
+        <!-- Matric Number -->
+        Matric No:
+        <input type="text"
+               name="matricNo"
+               required>
+
+        <br><br>
+
+        <!-- Password -->
+        Password:
+        <input type="password"
+               name="password"
+               required>
+
+        <br><br>
+
+        <!-- Submit Button -->
+        <input type="submit"
+               value="Login">
+
+    </form>
+
+</body>
+</html>
